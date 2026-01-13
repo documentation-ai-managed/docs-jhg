@@ -1,0 +1,122 @@
+{
+  "name": "JHG",
+  "initialRoute": "introduction",
+  "colors": {
+    "light": {
+      "brand": "#a3be51"
+    },
+    "dark": {
+      "brand": "#bace7d"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              {
+                "title": "Introduction",
+                "path": "introduction",
+                "icon": "star"
+              },
+              {
+                "title": "Getting Started",
+                "path": "getting-started",
+                "icon": "play"
+              }
+            ]
+          },
+          {
+            "group": "Packaging Solutions",
+            "icon": "package",
+            "pages": [
+              {
+                "title": "Packaging Services",
+                "path": "packaging-services",
+                "icon": "box"
+              },
+              {
+                "title": "Partnership Best Practices",
+                "path": "partnership-best-practices",
+                "icon": "award"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "openapi": "openapi.yaml"
+          }
+        ]
+      },
+      {
+        "tab": "Help Center",
+        "icon": "help-circle",
+        "pages": [
+          {
+            "title": "Help Center",
+            "path": "help-center",
+            "icon": "home"
+          },
+          {
+            "group": "FAQs",
+            "icon": "help-circle",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Ordering Packaging",
+                "path": "help-center/faq/ordering-packaging",
+                "icon": "help-circle"
+              }
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "icon": "alert-triangle",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Upload Artwork Issues",
+                "path": "help-center/troubleshooting/upload-artwork",
+                "icon": "alert-triangle"
+              }
+            ]
+          },
+          {
+            "group": "Guides",
+            "icon": "book-open",
+            "expandable": false,
+            "pages": [
+              {
+                "title": "Submit Packaging Specifications",
+                "path": "help-center/guides/submit-packaging-spec",
+                "icon": "book-open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "icon": "clock",
+        "pages": [
+          {
+            "title": "Release History",
+            "path": "changelog",
+            "icon": "history"
+          }
+        ]
+      }
+    ]
+  }
+}

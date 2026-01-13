@@ -1,0 +1,112 @@
+---
+title: Introduction to JHG
+description: Discover Jones Healthcare Group, a century-old leader in advanced packaging solutions for the healthcare, wellness, and nutrition industries.
+---
+
+## Overview
+
+Jones Healthcare Group (JHG) delivers advanced packaging solutions to the healthcare, wellness, and nutrition sectors worldwide. With over a century of expertise, you benefit from innovative designs that ensure product safety, compliance, and market appeal. JHG specializes in custom packaging that meets stringent regulatory standards while enhancing your brand.
+
+## Our History
+
+Founded over 100 years ago, JHG has evolved from basic bottling services to a global leader in healthcare packaging. You can trace our milestones through decades of innovation:
+
+- **1920s**: Pioneered early blister packaging for pharmaceuticals.
+- **1980s**: Expanded into high-speed bottling lines.
+- **2000s**: Integrated sustainable materials ahead of industry trends.
+- **Today**: Serve thousands of clients with end-to-end solutions.
+
+This legacy positions JHG as your trusted partner for reliable, future-proof packaging.
+
+## Key Services
+
+Explore JHG's core offerings through these specialized services. Each solution combines cutting-edge technology with regulatory expertise.
+
+<Columns cols={2}>
+  <Card title="Packaging Design" icon="edit-3" href="/services/design">
+    Create custom designs tailored to your product. From concept sketches to 3D prototypes, ensure compliance and shelf impact.
+  </Card>
+  <Card title="Blister Packaging" icon="package" href="/services/blistering">
+    High-precision blistering for pills, capsules, and devices. Achieve tamper-evident seals and child-resistant features.
+  </Card>
+  <Card title="Bottling Solutions" icon="droplet" href="/services/bottling">
+    Scalable bottling for liquids, powders, and tablets. Handle volumes from prototypes to millions of units.
+  </Card>
+  <Card title="Specialized Packaging" icon="shield" href="/services/specialized">
+    Custom solutions like serialization and cold-chain packaging. Meet unique needs for biologics and nutritionals.
+  </Card>
+</Columns>
+
+## Commitment to Innovation and Sustainability
+
+<Callout kind="success">
+  JHG leads with eco-friendly practices. You reduce your carbon footprint using recyclable materials and energy-efficient processes. Our R&D invests in biodegradable films and circular economy models, ensuring sustainable packaging without compromising quality.
+</Callout>
+
+## Quick Start: Request Your Quote
+
+Get started with JHG in minutes using our API for seamless quote requests.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Create an account at `https://dashboard.example.com/signup`. Verify your email to access the dashboard.
+  </Step>
+  <Step title="Generate API Key" icon="key">
+    Navigate to API settings and create a key. Store it securely as `YOUR_API_KEY`.
+  </Step>
+  <Step title="Request Quote" icon="send">
+    Use this code to submit your first packaging quote request:
+
+    <CodeGroup tabs="JavaScript,Python">
+      ```javascript
+      const response = await fetch('https://api.example.com/v1/quotes', {
+        method: 'POST',
+        headers: {
+          'Authorization': `Bearer ${YOUR_API_KEY}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          service: 'blistering',
+          volume: 10000,
+          product_type: 'capsules'
+        })
+      });
+      const quote = await response.json();
+      console.log(quote.price);
+      ```
+      ```python
+      import requests
+
+      headers = {
+          'Authorization': f'Bearer {YOUR_API_KEY}',
+          'Content-Type': 'application/json'
+      }
+      data = {
+          'service': 'blistering',
+          'volume': 10000,
+          'product_type': 'capsules'
+      }
+      response = requests.post('https://api.example.com/v1/quotes', json=data, headers=headers)
+      print(response.json()['price'])
+      ```
+    </CodeGroup>
+  </Step>
+</Steps>
+
+## Next Steps
+
+<Columns cols={3}>
+  <Card title="Quickstart Guide" icon="zap" href="/quickstart">
+    Dive into full setup and your first production run.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure your API access with robust auth methods.
+  </Card>
+  <Card title="Services Catalog" icon="package" href="/services">
+    Detailed specs for all packaging options.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Ready to transform your packaging? Start with the Quickstart Guide or contact sales at `sales@jhg.com`.
+</Callout>

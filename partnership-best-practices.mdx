@@ -1,0 +1,121 @@
+---
+title: Best Practices for JHG Partnerships
+description: Tips and strategies for successful collaboration with JHG to optimize your packaging projects.
+---
+
+## Overview
+
+Partnering with Jones Healthcare Group (JHG) enables you to leverage over a century of expertise in healthcare packaging. Follow these best practices to select packaging types, integrate sustainability, coordinate supply chains, and scale production effectively. These strategies ensure compliant, efficient projects that meet health, wellness, and nutrition sector demands.
+
+<Columns cols={2}>
+  <Card title="Key Benefits" icon="shield">
+    Achieve FDA-compliant packaging with rapid prototyping.
+  </Card>
+  <Card title="Success Metrics" icon="trending-up">
+    Partners report `<25%` reduction in time-to-market.
+  </Card>
+</Columns>
+
+## Selecting Appropriate Packaging Types
+
+Choose packaging based on product form, shelf life, and regulatory needs. JHG offers blister packs, bottles, and specialized formats.
+
+| Packaging Type | Best For | Volume Range |
+| -------------- | -------- | ------------ |
+| Blister Packs | Tablets, capsules | Low to high |
+| Bottling | Liquids, powders | Medium to high |
+| Specialized | Custom shapes | Project-specific |
+
+<Callout kind="tip">
+  Consult JHG's design team early to match packaging to your formulation stability requirements.
+</Callout>
+
+<CodeGroup tabs="JSON,YAML">
+  ```json
+  {
+    "packagingType": "blister",
+    "product": "vitamin-c-tablets",
+    "dimensions": {
+      "width": "100mm",
+      "height": "50mm"
+    },
+    "compliance": ["FDA", "USP"]
+  }
+  ```
+  ```yaml
+  packagingType: blister
+  product: vitamin-c-tablets
+  dimensions:
+    width: 100mm
+    height: 50mm
+  compliance:
+    - FDA
+    - USP
+  ```
+</CodeGroup>
+
+## Integrating Sustainability Goals
+
+Align your projects with JHG's eco-friendly materials and processes. Prioritize recyclable polymers and reduced waste.
+
+<Steps>
+  <Step title="Assess Goals" icon="target">
+    Define targets like `<50%` recycled content.
+  </Step>
+  <Step title="Select Materials" icon="leaf">
+    Use JHG's bio-based options.
+  </Step>
+  <Step title="Certify Compliance" icon="check-circle">
+    Obtain certifications like ISO 14001.
+  </Step>
+</Steps>
+
+## Managing Supply Chain Coordination
+
+Streamline coordination to minimize delays. Use shared dashboards for real-time tracking.
+
+```mermaid
+graph TD
+    A[Your Order] --> B[JHG Design Review]
+    B --> C[Material Sourcing]
+    C --> D[Production]
+    D --> E[Quality Check]
+    E --> F[Delivery]
+```
+
+<Tabs>
+  <Tab title="Small Batches" icon="package">
+    Schedule weekly check-ins via JHG portal.
+  </Tab>
+  <Tab title="Large Volumes" icon="truck">
+    Integrate EDI for automated updates.
+  </Tab>
+</Tabs>
+
+## Scaling Production Volumes
+
+Prepare for growth by validating processes early.
+
+<Expandable title="Advanced Scaling Tips" default-open="false">
+
+- Test pilot runs at `10x` target volume.
+- Negotiate volume discounts post-validation.
+- Use JHG's capacity planner tool.
+
+</Expandable>
+
+<Callout kind="alert">
+  Monitor lead times, as scaling beyond `1M` units requires `12-week` notice.
+</Callout>
+
+<Columns cols={3}>
+  <Card title="Next: Quickstart" icon="rocket" href="/quickstart">
+    Begin your first project.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure partner access.
+  </Card>
+  <Card title="Contact JHG" icon="phone" href="https://jhg.com/contact">
+    Schedule consultation.
+  </Card>
+</Columns>

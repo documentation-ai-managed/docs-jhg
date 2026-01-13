@@ -1,0 +1,143 @@
+---
+title: Packaging Services Overview
+description: Detailed exploration of JHG's core packaging solutions tailored for the healthcare sector.
+---
+
+## Overview
+
+Jones Healthcare Group (JHG) delivers advanced packaging solutions for health, wellness, and nutrition products. You benefit from over a century of expertise in custom design, blistering, bottling, and specialized packaging. These services ensure your products meet strict regulatory standards while enhancing shelf appeal and patient safety.
+
+<Columns cols={3}>
+  <Card title="Custom Design" icon="edit-3" href="#custom-design">
+    Tailored packaging that aligns with your brand and product needs.
+  </Card>
+  <Card title="Blistering & Bottling" icon="package" href="#techniques">
+    High-volume production with precision filling techniques.
+  </Card>
+  <Card title="Specialized Solutions" icon="shield" href="#specialized">
+    Protective packaging for sensitive health products.
+  </Card>
+</Columns>
+
+## Custom Packaging Design Processes
+
+Begin your custom packaging journey with JHG's structured approach. You collaborate with design experts to create solutions that protect products and comply with regulations.
+
+<Steps>
+  <Step title="Consultation" icon="phone">
+    Share your product specs and branding goals.
+
+    Discuss requirements like material types and size constraints.
+  </Step>
+  <Step title="Prototyping" icon="tool">
+    Receive 3D renders and physical samples within weeks.
+  </Step>
+  <Step title="Validation" icon="check-circle">
+    Test prototypes for durability and regulatory approval.
+  </Step>
+  <Step title="Production" icon="truck">
+    Scale to full production with quality assurance.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Start with a free consultation to optimize your design for cost and compliance.
+</Callout>
+
+## Blistering and Bottling Techniques
+
+JHG excels in high-precision blistering and bottling. Choose the best method for your product volume and form.
+
+<Tabs>
+  <Tab title="Blistering" icon="package">
+    Ideal for tablets and capsules. PVC or aluminum foils ensure tamper-evidence.
+
+    ```mermaid
+    graph LR
+        A[Product Loading] --> B[Forming]
+        B --> C[Sealing]
+        C --> D[Quality Check]
+        D --> E[Packaging]
+    ```
+  </Tab>
+  <Tab title="Bottling" icon="droplets">
+    Perfect for liquids and powders. Automated filling maintains sterility.
+
+    | Feature          | Benefit                     |
+    |------------------|-----------------------------|
+    | Child-resistant  | Meets CPSC standards        |
+    | Tamper-evident   | FDA-compliant seals         |
+    | Capacity         | Up to 500mL per bottle      |
+  </Tab>
+</Tabs>
+
+## Specialized Packaging for Health Products
+
+For sensitive items like injectables or nutraceuticals, JHG provides barrier-protected solutions.
+
+<Expandable title="Advanced Barrier Features" default-open="true">
+  Multi-layer films block oxygen and moisture. You select from PET/PE laminates or custom composites.
+
+  Example spec configuration:
+
+  ```json
+  {
+    "material": "PET/AL/PE",
+    "barrier_level": "high",
+    "shelf_life": "24 months"
+  }
+  ```
+</Expandable>
+
+<Expandable title="Serialization Integration">
+  Add track-and-trace for supply chain security.
+</Expandable>
+
+## Regulatory Compliance
+
+JHG ensures all packaging adheres to FDA, USP, and EU standards. You receive documentation for audits.
+
+<Callout kind="alert">
+  Non-compliance risks product recalls. JHG's validation processes mitigate this.
+</Callout>
+
+```mermaid
+sequenceDiagram
+    Client->>JHG: Submit Specs
+    JHG->>Lab: Test Materials
+    Lab->>JHG: Compliance Report
+    JHG->>Client: Approved Packaging
+```
+
+Integrate via API for orders:
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const response = await fetch('https://api.example.com/packaging/order', {
+    method: 'POST',
+    headers: { 'Authorization': 'Bearer YOUR_API_KEY' },
+    body: JSON.stringify({
+      service: 'blistering',
+      quantity: 10000,
+      specs: { material: 'PVC' }
+    })
+  });
+  ```
+  ```python
+  import requests
+  response = requests.post(
+      'https://api.example.com/packaging/order',
+      headers={'Authorization': 'Bearer YOUR_API_KEY'},
+      json={'service': 'blistering', 'quantity': 10000, 'specs': {'material': 'PVC'}}
+  )
+  ```
+</CodeGroup>
+
+<Columns cols={2}>
+  <Card title="Next: Quickstart" icon="rocket" href="/quickstart">
+    Set up your first order.
+  </Card>
+  <Card title="Contact Sales" icon="mail" href="https://example.com/contact" target="_blank">
+    Get a quote today.
+  </Card>
+</Columns>

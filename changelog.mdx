@@ -1,0 +1,133 @@
+---
+title: Changelog
+description: Track the latest updates, service enhancements, and company milestones at JHG.
+---
+
+## Changelog Overview
+
+Jones Healthcare Group continuously evolves its packaging solutions to meet the demands of the healthcare, wellness, and nutrition sectors. This changelog highlights recent service expansions, quality standard updates, sustainability initiatives, and key partnerships. Review these updates to integrate the latest innovations into your supply chain.
+
+<Callout kind="info">
+  Subscribe to our newsletter or RSS feed to receive notifications about new releases and service improvements.
+</Callout>
+
+## Recent Updates
+
+<Update label="2024-10-15" description="v2.1.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Expanded blister packaging services with high-speed automation for increased throughput.
+- Added sustainability initiative: Recyclable material options for all bottling lines.
+
+## Improvements
+
+- Updated quality standards to comply with the latest ISO 15378:2023 for primary packaging materials.
+- Enhanced tracking API endpoint at `https://api.example.com/v2/track` for real-time shipment visibility.
+
+````jsx
+// Example: Track a packaging order
+const response = await fetch('https://api.example.com/v2/track?orderId=YOUR_ORDER_ID', {
+  headers: {
+    'Authorization': `Bearer YOUR_API_KEY`
+  }
+});
+````
+
+## Partnerships
+
+- Announced collaboration with EcoPack Solutions for carbon-neutral packaging certifications.
+</Update>
+
+<Update label="2024-09-20" description="v2.0.0" tags={["feature", "breaking"]}>
+## New Features
+
+- Introduced specialized nutrition sector packaging with tamper-evident seals.
+- Launched API for custom packaging design submissions at `https://api.example.com/v2/design`.
+
+## Breaking Changes
+
+- Migrated from v1 authentication to OAuth 2.0. Update your integrations accordingly.
+
+````javascript
+// Updated auth flow
+const token = await getOAuthToken('client_id', 'client_secret');
+fetch('https://api.example.com/v2/design', {
+  headers: { 'Authorization': `Bearer ${token}` }
+});
+````
+
+## Improvements
+
+- Quality assurance processes now include AI-driven defect detection.
+</Update>
+
+<Update label="2024-08-10" description="v1.5.0" tags={["improvement", "bugfix"]}>
+## Improvements
+
+- Optimized bottling throughput by 25% with new robotic filling systems.
+- Integrated sustainability metrics reporting in customer dashboards.
+
+## Bug Fixes
+
+- Resolved intermittent delays in blister card serialization.
+- Fixed API rate limiting issues for high-volume wellness product orders.
+</Update>
+
+## Key Milestones
+
+<Columns cols={3}>
+  <Card title="Service Expansion" icon="package" href="#recent-updates">
+    New blister and bottling lines now serve global nutrition brands with faster turnaround.
+  </Card>
+  <Card title="Quality Excellence" icon="award" href="#recent-updates">
+    Full compliance with ISO 15378:2023 ensures top-tier pharmaceutical packaging standards.
+  </Card>
+  <Card title="Sustainability Focus" icon="leaf" href="#recent-updates">
+    Eco-friendly materials and carbon tracking advance our green initiatives.
+  </Card>
+</Columns>
+
+## Stay Updated
+
+Follow these steps to integrate the latest JHG services into your operations:
+
+<Steps>
+  <Step title="Review Updates" icon="book-open">
+    Check this changelog regularly for new features and API changes.
+  </Step>
+  <Step title="Test Integrations" icon="code">
+    Use the sandbox environment at `https://api.example.com/sandbox` to validate your setup.
+
+    <CodeGroup tabs="JavaScript,Python">
+    ````javascript
+    // Test order creation
+    await fetch('https://api.example.com/sandbox/orders', {
+      method: 'POST',
+      body: JSON.stringify({ type: 'blister', quantity: 10000 })
+    });
+    ````
+
+    ````python
+    import requests
+    requests.post('https://api.example.com/sandbox/orders',
+                  json={'type': 'blister', 'quantity': 10000})
+    ````
+    </CodeGroup>
+  </Step>
+  <Step title="Contact Support" icon="message-circle">
+    Reach out via `support@jhg.com` for migration assistance or custom solutions.
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="Features" icon="star">
+    Discover service expansions like automated blistering and design APIs.
+  </Tab>
+  <Tab title="Sustainability" icon="leaf">
+    New recyclable options and emissions tracking tools.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  For partnership opportunities or custom packaging consultations, visit `https://jhg.com/contact`.
+</Callout>
